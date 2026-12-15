@@ -1,0 +1,6 @@
+ml_project1_data.csv
+outputs/*.sqlite
+outputs/*.sqlite-*
+.ipynb_checkpoints/
+__pycache__/
+.venv/
