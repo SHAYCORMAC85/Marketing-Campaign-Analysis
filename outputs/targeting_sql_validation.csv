@@ -1,0 +1,4 @@
+Scenario,SQL_Customers,SQL_Conversions,SQL_Profit,Status
+Everyone (actual),2240,334,-3046,PASS
+All high-performing (projected),1855,315,-2100,PASS
+Best combined segment (projected),385,130,275,PASS

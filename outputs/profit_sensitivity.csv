@@ -1,0 +1,7 @@
+Assumption,Response_Rate,Customers,Expected_Conversions,Expected_Profit
+Lower historical 95% bound,0.29223388992226235,385,112.510047620071,82.6105238208
+5 percentage points below historical,0.2876623376623377,385,110.75,63.25
+Break-even rate,0.2727272727272727,385,104.99999999999999,-0.0
+Historical rate,0.33766233766233766,385,130.0,275.0
+5 percentage points above historical,0.38766233766233765,385,149.25,486.75
+Upper historical 95% bound,0.3862983314640352,385,148.72485761365354,480.9734337502

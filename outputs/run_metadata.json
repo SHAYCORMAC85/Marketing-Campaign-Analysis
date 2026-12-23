@@ -1,0 +1,16 @@
+{
+  "source_sha256": "0aafe07cf235ffe67f0e69e264bdd2cef38aa562fb0ec89d9c22c02d8336d60c",
+  "source_rows": 2240,
+  "source_columns": 29,
+  "reference_date": "2014-06-29",
+  "python": "3.13.5",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "sqlite": "3.46.1",
+  "campaigns": 6,
+  "segments": 35,
+  "qualifying_segments": 9,
+  "sql_checks": "PASS"
+}

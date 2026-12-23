@@ -1,1 +1,2 @@
 PASS: campaign rates, segment counts/rates/spend, campaign 6 actual profit match SQL and Pandas.
+PASS: all three targeting audiences and profits independently match SQLite.

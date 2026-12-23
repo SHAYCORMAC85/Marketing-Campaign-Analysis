@@ -1,0 +1,9 @@
+issue,action,reason,rows_affected
+Date stored as text,Convert to datetime,Needed for age reference year and tenure,2240
+Implausible age outside 18–100,Set birth year and derived age to missing,Keep customer in campaign totals; age cannot be verified,3
+Missing income,Keep missing; use Unknown income segment later,Avoid inventing income; retain customer,24
+Extreme income 666666,Set to missing for income analysis,Unverified isolated outlier; not necessarily invalid,1
+Marital status Alone,Map to Single,Treat similar labels consistently,3
+Marital status Absurd / YOLO,Map to Unknown,Cannot infer actual marital status,4
+Education label 2n Cycle,Rename to Second Cycle,Readable label; retain category membership,203
+Duplicate records or customer IDs,No removal,No duplicates found,0
